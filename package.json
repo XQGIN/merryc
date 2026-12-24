@@ -1,0 +1,30 @@
+{
+  "name": "winter-post",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "build:html": "node build-html.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "preact": "^11.3.0",
+    "solid-js": "^1.9.21",
+    "svelte": "^5.63.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "vue": "^3.5.48"
+  }
+}
